@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- daisyui and tailwindcss playcdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- font awesome playcdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="container mx-auto my-10">
+        <h2 class="text-[#002c5c] font-semibold text-3xl ">Job Application Tracker</h2>
+        <div class="grid grid-cols-3 gap-5 my-10">
+            <div
+                class="border border-gray-200 pl-6 py-4 space-y-2 rounded-md hover:border-[#0e3865] transition-all duration-200 shadow-sm">
+                <h3 class="text-lg text-gray-800 ">Total</h3>
+                <p class="text-xl font-semibold text-[#0e3865]">8</p>
+            </div>
+            <div
+                class="border border-gray-200 pl-6 py-4 space-y-2 rounded-md hover:border-green-500 over:border-green-500 transition-all duration-200 shadow-sm">
+                <h3 class="text-lg text-gray-800 ">Interview</h3>
+                <p class="text-xl font-semibold text-green-500">0</p>
+            </div>
+            <div
+                class="border border-gray-200 pl-6 py-4 space-y-2 rounded-md hover:border-red-500 over:border-red-500 transition-all duration-200 shadow-sm">
+                <h3 class="text-lg text-gray-800 ">Rejected</h3>
+                <p class="text-xl font-semibold text-red-500">0</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- hr -->
+        <section class="container mx-auto">
+            <hr class="container mx-auto my-8 border-t border-gray-200">
+            <div class="flex justify-between items-center">
+                <h2 class="text-[#0e3865] text-xl font-semibold">Available Jobs</h2>
+                <p class="font-medium text-gray-500 text-sm">8 Jobjs</p>
+            </div>
+        </section>
+        <!-- btn conatiner -->
+        <section class="flex items-center gap-2 container mx-auto my-4" id="btn-container">
+
+
+
+
+        </section>
+        <section id="card-container" class="flex flex-col gap-5 container mx-auto"></section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
